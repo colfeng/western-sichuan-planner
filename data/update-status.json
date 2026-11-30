@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-10-19T09:16:39+00:00",
-  "successfulSources": 4,
+  "lastAttemptAt": "2026-11-30T13:33:30+00:00",
+  "successfulSources": 2,
   "totalSources": 7,
   "sourceResults": [
     {
       "sourceId": "ganzi-transport",
       "ok": false,
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "sourceId": "aba-government",
@@ -17,7 +17,7 @@
     {
       "sourceId": "jiuzhaigou-notices",
       "ok": true,
-      "candidateCount": 6
+      "candidateCount": 3
     },
     {
       "sourceId": "huanglong-official",
@@ -26,13 +26,13 @@
     },
     {
       "sourceId": "daocheng-notices",
-      "ok": true,
-      "candidateCount": 0
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "sourceId": "aba-attractions",
-      "ok": true,
-      "candidateCount": 0
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "sourceId": "openstreetmap-services",
