@@ -4,60 +4,6 @@
     "candidateType": "attraction",
     "agencyZh": "九寨沟景区官方网站",
     "agencyEn": "Jiuzhaigou official site",
-    "titleZh": "九寨沟景区关于全域恢复开放的通告",
-    "url": "https://www.jiuzhai.com/news/notice/11290-2026-07-29-02-04-43",
-    "suggestedStatus": "reopened",
-    "requiresHumanReview": true,
-    "discoveredAt": "2026-08-31T02:45:17+00:00",
-    "reviewStatus": "pending",
-    "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
-    "suggestedAttractionIds": [
-      "jiuzhaigou"
-    ],
-    "publishedAt": "2026-07-29"
-  },
-  {
-    "sourceId": "jiuzhaigou-notices",
-    "candidateType": "attraction",
-    "agencyZh": "九寨沟景区官方网站",
-    "agencyEn": "Jiuzhaigou official site",
-    "titleZh": "关于九寨沟景区游览调整相关事宜告知书",
-    "url": "https://www.jiuzhai.com/news/notice/11278-2026-07-26-15-39-38",
-    "suggestedStatus": "notice",
-    "requiresHumanReview": true,
-    "discoveredAt": "2026-08-31T02:45:17+00:00",
-    "reviewStatus": "pending",
-    "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
-    "suggestedAttractionIds": [
-      "jiuzhaigou"
-    ],
-    "publishedAt": "2026-07-26"
-  },
-  {
-    "sourceId": "jiuzhaigou-notices",
-    "candidateType": "attraction",
-    "agencyZh": "九寨沟景区官方网站",
-    "agencyEn": "Jiuzhaigou official site",
-    "titleZh": "九寨沟暑期“清凉一夏”旅游公告",
-    "url": "https://www.jiuzhai.com/news/notice/11241-2026-07-08-03-30-49",
-    "suggestedStatus": "notice",
-    "requiresHumanReview": true,
-    "discoveredAt": "2026-08-31T02:45:17+00:00",
-    "reviewStatus": "pending",
-    "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
-    "suggestedAttractionIds": [
-      "jiuzhaigou"
-    ],
-    "publishedAt": "2026-07-08"
-  },
-  {
-    "sourceId": "jiuzhaigou-notices",
-    "candidateType": "attraction",
-    "agencyZh": "九寨沟景区官方网站",
-    "agencyEn": "Jiuzhaigou official site",
     "titleZh": "旅游公告",
     "url": "https://www.jiuzhai.com/news/notice",
     "suggestedStatus": "notice",
@@ -65,7 +11,7 @@
     "discoveredAt": "2026-08-31T02:45:17+00:00",
     "reviewStatus": "pending",
     "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
+    "lastSeenAt": "2026-12-07T13:17:05+00:00",
     "suggestedAttractionIds": []
   },
   {
@@ -80,7 +26,7 @@
     "discoveredAt": "2026-08-31T02:45:17+00:00",
     "reviewStatus": "pending",
     "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
+    "lastSeenAt": "2026-12-07T13:17:05+00:00",
     "suggestedAttractionIds": []
   },
   {
@@ -95,7 +41,7 @@
     "discoveredAt": "2026-08-31T02:45:17+00:00",
     "reviewStatus": "pending",
     "affectsPlanner": false,
-    "lastSeenAt": "2026-10-19T09:16:39+00:00",
+    "lastSeenAt": "2026-12-07T13:17:05+00:00",
     "suggestedAttractionIds": []
   }
 ]
