@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-10-19T09:16:39+00:00",
-  "successfulSources": 4,
+  "lastAttemptAt": "2026-12-21T10:29:27+00:00",
+  "successfulSources": 2,
   "totalSources": 7,
   "sourceResults": [
     {
       "sourceId": "ganzi-transport",
       "ok": false,
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "sourceId": "aba-government",
@@ -16,8 +16,8 @@
     },
     {
       "sourceId": "jiuzhaigou-notices",
-      "ok": true,
-      "candidateCount": 6
+      "ok": false,
+      "error": "Remote end closed connection without response"
     },
     {
       "sourceId": "huanglong-official",
@@ -26,8 +26,8 @@
     },
     {
       "sourceId": "daocheng-notices",
-      "ok": true,
-      "candidateCount": 0
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "sourceId": "aba-attractions",
@@ -37,7 +37,7 @@
     {
       "sourceId": "openstreetmap-services",
       "ok": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ]
 }
